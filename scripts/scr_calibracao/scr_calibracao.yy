@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_calibracao",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_calibracao",
+  "parent":{
+    "name":"salas",
+    "path":"folders/salas.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

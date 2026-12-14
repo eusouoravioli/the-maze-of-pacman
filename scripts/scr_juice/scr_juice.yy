@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_juice",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_juice",
+  "parent":{
+    "name":"salas",
+    "path":"folders/salas.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_medidor",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_medidor",
+  "parent":{
+    "name":"salas",
+    "path":"folders/salas.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

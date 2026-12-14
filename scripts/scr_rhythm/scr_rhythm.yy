@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_rhythm",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_rhythm",
+  "parent":{
+    "name":"musicas",
+    "path":"folders/musicas.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
